@@ -1,0 +1,6 @@
+{
+  "name": "AudioLessonMaker",
+  "description": "Transform text, documents, or topics into interactive audio lessons, podcast discussions, synchronized transcripts, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
